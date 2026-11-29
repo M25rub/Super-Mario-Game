@@ -19,7 +19,7 @@ Put all the `.ASM` and `.INC` files and `NASM.EXE` in the same folder (for examp
 mount c D:\Assembly
 c:
 nasm MAIN.ASM -o MARIO.COM
-MARIO
+MARIO.COM
 ```
 
 Only `MAIN.ASM` is assembled; it pulls in the other files with `%include`.
