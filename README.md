@@ -7,9 +7,9 @@ Group #__ · Section CS-3A
 
 | Member | Roll No. | Modules built |
 |---|---|---|
-| NAME | 2xF-xxxx | **Module 1 – Engine & I/O** (`MAIN.ASM`, `INPUT.ASM`, `SOUND.ASM`, `VIDEO.ASM`, `HISCORE.ASM`, `DATA.ASM`, `VARS.ASM`, `CONSTS.INC`, `MACROS.INC`): main loop and game states, keyboard handler (INT 09h), PC-speaker sound, mode 13h graphics (back buffer, sprites, text), saved high score |
-| NAME | 2xF-xxxx | **Module 2 – Player & world** (`PLAYER.ASM`, `WORLD.ASM`, `LEVELS.ASM`): Mario movement and jump, block hits, health and death, flagpole scoring, timer, camera, World 1-1 and 1-2 layouts |
-| NAME | 2xF-xxxx | **Module 3 – Enemies & display** (`ENEMY.ASM`, `EFFECTS.ASM`, `HUD_DRAW.ASM`, `SCREENS.ASM`, `SPRITE.ASM`): Goomba, Koopa and shell, score pop-ups, brick debris, fireworks, HUD with hearts and hurry blink, title / life-lost / pause / game over / level complete screens |
+| Merub | 25F-0534 | **Module 1 – Engine & I/O** (`MAIN.ASM`, `INPUT.ASM`, `SOUND.ASM`, `VIDEO.ASM`, `HISCORE.ASM`, `DATA.ASM`, `VARS.ASM`, `CONSTS.INC`, `MACROS.INC`): main loop and game states, keyboard handler (INT 09h), PC-speaker sound, mode 13h graphics (back buffer, sprites, text), saved high score |
+| Kiran | 25F-0601 | **Module 2 – Player & world** (`PLAYER.ASM`, `WORLD.ASM`, `LEVELS.ASM`): Mario movement and jump, block hits, health and death, flagpole scoring, timer, camera, World 1-1 and 1-2 layouts |
+| Sawaira | 25F-0792 | **Module 3 – Enemies & display** (`ENEMY.ASM`, `EFFECTS.ASM`, `HUD_DRAW.ASM`, `SCREENS.ASM`, `SPRITE.ASM`): Goomba, Koopa and shell, score pop-ups, brick debris, fireworks, HUD with hearts and hurry blink, title / life-lost / pause / game over / level complete screens |
 
 ## Build and run (inside DOSBox)
 
