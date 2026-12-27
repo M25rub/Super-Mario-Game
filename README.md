@@ -1,7 +1,7 @@
 # Super Mario Engine – 8086 Assembly (NASM, DOS .COM)
 
 EL2003 Computer Organization & Assembly Language – Semester Project
-Group #__ · Section CS-3A
+Section CS-3A
 
 ## Team
 
